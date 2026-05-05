@@ -2,13 +2,15 @@
 
 **AI-Powered Fraud Detection using Machine Learning — Imbalanced Data & Anomaly Detection**
 
+> 🎓 **Major Project** — Built during internship at [**Internwave Edtech**](https://internwave.com)
+
 ![Model Comparison](output/model_comparison.png)
 
 ---
 
 ## 📋 Project Overview
 
-This major project tackles **credit card fraud detection** on a highly imbalanced dataset (only **0.39% fraud rate**). It implements multiple **class-balancing techniques** and compares **three ML models** with a premium **web dashboard** for visualization and real-time predictions.
+This major project, developed as part of an internship at **Internwave Edtech**, tackles **credit card fraud detection** on a highly imbalanced dataset (only **0.39% fraud rate**). It implements multiple **class-balancing techniques** and compares **three ML models** with a premium **web dashboard** for visualization and real-time predictions.
 
 ### Key Challenges Addressed
 - ⚖️ **Highly Imbalanced Dataset** — 553,574 legitimate vs 2,145 fraud transactions
@@ -160,4 +162,4 @@ Open **http://localhost:5000** in your browser.
 
 ## 📝 License
 
-This project is for educational purposes as part of a major academic project.
+This project was developed for educational purposes as a **major internship project** at **Internwave Edtech**.
