@@ -1,0 +1,42 @@
+# ─── Data Files (too large for GitHub) ───
+*.csv
+*.data
+
+# ─── Trained Models (too large, regenerated via train_models.py) ───
+models/*.pkl
+
+# ─── Python ───
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# ─── Virtual Environment ───
+venv/
+env/
+.env/
+.venv/
+
+# ─── IDE ───
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── OS ───
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Temp/Scratch ───
+explore_data.py
+extract_pdf.py
+
+# ─── Misc ───
+*.log

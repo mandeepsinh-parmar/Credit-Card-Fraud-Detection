@@ -1,0 +1,165 @@
+{
+  "dataset_stats": {
+    "total_transactions": 555719,
+    "fraud_count": 2145,
+    "legit_count": 553574,
+    "fraud_percentage": 0.386,
+    "avg_amount": 69.39,
+    "max_amount": 22768.11,
+    "categories": 14,
+    "category_list": [
+      "personal_care",
+      "health_fitness",
+      "misc_pos",
+      "travel",
+      "kids_pets",
+      "shopping_pos",
+      "food_dining",
+      "home",
+      "entertainment",
+      "shopping_net",
+      "misc_net",
+      "grocery_pos",
+      "gas_transport",
+      "grocery_net"
+    ]
+  },
+  "balancing_stats": {
+    "original": {
+      "total": 444575,
+      "fraud": 1716,
+      "legit": 442859
+    },
+    "smote": {
+      "total": 664288,
+      "fraud": 221429,
+      "legit": 442859
+    },
+    "undersampled": {
+      "total": 5148,
+      "fraud": 1716,
+      "legit": 3432
+    }
+  },
+  "model_results": {
+    "Logistic Regression (SMOTE)": {
+      "accuracy": 93.78,
+      "precision": 4.52,
+      "recall": 75.06,
+      "f1": 8.52,
+      "auc_roc": 85.91,
+      "dataset": "SMOTE",
+      "model": "Logistic Regression"
+    },
+    "Random Forest (SMOTE)": {
+      "accuracy": 99.86,
+      "precision": 84.75,
+      "recall": 76.46,
+      "f1": 80.39,
+      "auc_roc": 99.01,
+      "dataset": "SMOTE",
+      "model": "Random Forest"
+    },
+    "XGBoost (SMOTE)": {
+      "accuracy": 99.02,
+      "precision": 27.46,
+      "recall": 93.71,
+      "f1": 42.47,
+      "auc_roc": 99.16,
+      "dataset": "SMOTE",
+      "model": "XGBoost"
+    },
+    "Logistic Regression (Undersampled)": {
+      "accuracy": 94.04,
+      "precision": 4.67,
+      "recall": 74.36,
+      "f1": 8.78,
+      "auc_roc": 85.79,
+      "dataset": "Undersampled",
+      "model": "Logistic Regression"
+    },
+    "Random Forest (Undersampled)": {
+      "accuracy": 98.44,
+      "precision": 18.97,
+      "recall": 92.77,
+      "f1": 31.5,
+      "auc_roc": 99.4,
+      "dataset": "Undersampled",
+      "model": "Random Forest"
+    },
+    "XGBoost (Undersampled)": {
+      "accuracy": 95.76,
+      "precision": 8.23,
+      "recall": 98.37,
+      "f1": 15.19,
+      "auc_roc": 99.62,
+      "dataset": "Undersampled",
+      "model": "XGBoost"
+    },
+    "Logistic Regression (Original)": {
+      "accuracy": 94.04,
+      "precision": 4.68,
+      "recall": 74.59,
+      "f1": 8.81,
+      "auc_roc": 85.68,
+      "dataset": "Original",
+      "model": "Logistic Regression"
+    },
+    "Random Forest (Original)": {
+      "accuracy": 99.87,
+      "precision": 95.58,
+      "recall": 70.63,
+      "f1": 81.23,
+      "auc_roc": 98.13,
+      "dataset": "Original",
+      "model": "Random Forest"
+    },
+    "XGBoost (Original)": {
+      "accuracy": 99.73,
+      "precision": 59.55,
+      "recall": 93.01,
+      "f1": 72.61,
+      "auc_roc": 99.81,
+      "dataset": "Original",
+      "model": "XGBoost"
+    }
+  },
+  "isolation_forest": {
+    "accuracy": 99.32,
+    "precision": 11.68,
+    "recall": 11.66,
+    "f1": 11.67
+  },
+  "best_model": "Random Forest (Original)",
+  "feature_columns": [
+    "amt",
+    "category_enc",
+    "gender_enc",
+    "city_pop",
+    "hour",
+    "day_of_week",
+    "month",
+    "distance",
+    "age"
+  ],
+  "categories": [
+    "entertainment",
+    "food_dining",
+    "gas_transport",
+    "grocery_net",
+    "grocery_pos",
+    "health_fitness",
+    "home",
+    "kids_pets",
+    "misc_net",
+    "misc_pos",
+    "personal_care",
+    "shopping_net",
+    "shopping_pos",
+    "travel"
+  ],
+  "genders": [
+    "F",
+    "M"
+  ]
+}
